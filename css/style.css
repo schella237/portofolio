@@ -1,0 +1,53 @@
+body{
+    padding-top: 56px;
+}
+
+.hero-section{
+    background: linear-gradient(rgba(26, 35, 126, 0.8)), url() center/cover no-repeat;
+    padding: 120px 0;
+}
+
+#filter-button .btn{
+    margin: 5px;
+}
+
+#filter-button .btn.active{
+    background-color: #1A237E;
+    color: white;
+    border-color: #1A237E;
+}
+
+.portfilio-item .card-img-top{
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.portfilio-item .card{
+    transition: transform 0.3s ease;
+    overflow: hidden;
+
+    .portfilio-item .card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+}
+.portfilio-item{
+    transition: all 0.4s ease;
+}
+
+.card{
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.btn-success{
+    background-color: #25D366;
+    border-color: #25D366;
+}
